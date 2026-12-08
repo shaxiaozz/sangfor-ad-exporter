@@ -12,7 +12,7 @@ import (
 
 // 创建一个跳过 HTTPS 校验的 HTTP 客户端
 var insecureHttpClient = &http.Client{
-	Timeout: 10 * time.Second,
+	Timeout: 30 * time.Second,
 	Transport: &http.Transport{
 		TLSClientConfig: &tls.Config{
 			InsecureSkipVerify: true,
